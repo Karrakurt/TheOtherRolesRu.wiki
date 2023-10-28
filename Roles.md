@@ -1,5 +1,7 @@
 # Roles
 
+The [Role Assignment](#role-assignment) sections explains how the roles are being distributed among the players.
+
 ## Role Assignment
 
 First you need to choose how many special roles of each kind (Impostor/Neutral/Crewmate) you want in the game.
