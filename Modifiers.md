@@ -2,6 +2,125 @@
 A Modifier is an addition to your Impostor/Neutral/Crewmate role.
 Some Modifiers can be ingame more than once (Quantity option).
 
+## Sunglasses
+
+The Sunglasses will lower the Crewmate's vision by a small percentage. The percentage is configurable in the options.\
+The vision will also be affected when lights out.
+
+**NOTE:**
+- Sunglasses only affects Crewmates.
+- If you have the Sunglasses Modifier and get sidekicked, you will lose the Modifier.
+
+### Game Options
+| Name | Description
+|----------|:-------------:|
+| Sunglasses Spawn Chance | -
+| Sunglasses Quantity | -
+| Vision with sunglasses | -
+-----------------------
+
+## Mini
+
+The Mini's character is smaller and hence visible to everyone in the game.\
+The Mini cannot be killed until it turns 18 years old, however it can be voted out.
+
+**Impostor/Jackal Mini:**
+- While growing up the kill cooldown is doubled. When it's fully grown up its kill cooldown is 2/3 of the default one.
+- If it gets thrown out of the ship, everything is fine.
+
+**Crewmate Mini:**
+- The Crewmate Mini aims to play out the strength its invincibility in the early game.
+- If it gets thrown out of the ship before it turns 18, everyone loses. So think twice before you vote out a Mini.
+
+**Neutral Mini:**
+- The cooldown is not effected, except for the Team Jackal/Sidekick.
+- If it gets thrown out of the ship, everything is fine except for the Jester.
+- If the Jester Mini gets voted out the game will end in a Jester win.
+
+**NOTE:**
+- If the Sheriff tries to kill the Mini before it's fully grown, nothing happens.
+- The Sheriff can kill the Impostor/Neutral Mini, but only if it's fully grown up.
+- If the Mini's primary role is guessed correctly, it dies like every other role and nothing further happens.
+
+### Game Options
+| Name | Description |
+|----------|:-------------:|
+| Mini Spawn Chance | -
+| Mini  | Mini Growing Up Duration
+| Mini Grows Up In Meeting | -
+-----------------------
+
+## VIP
+
+An Impostor, Jackal or Crewmate can be affected by the VIP (Very Important Player) Modifier.\
+The VIP will show everyone when he dies with a flash similar to the Seer Flash.\
+If the option Show Team Color is On, then everyone will get a flash in the color of the team the player was part of.
+
+Teams:
+- Impostor = Red
+- Neutral = Blue
+- Crewmate = White
+
+### Game Options
+| Name | Description
+|----------|:-------------:|
+| VIP Spawn Chance | -
+| VIP Quantity | -
+| Show Team Color | -
+-----------------------
+
+## Invert
+
+The Invert Modifier inverts your controls (no matter if keyboard or mouse).\
+\
+**NOTE**
+- Impostor, Neutral or Crewmate roles can have this Modifier
+
+### Game Options
+| Name | Description
+|----------|:-------------:|
+| Invert Spawn Chance | -
+| Invert Quantity | -
+-----------------------
+
+## Chameleon
+
+The Chameleon becomes (partially or fully) invisible when standing still for x-seconds (depends on the settings).\
+\
+**NOTE**
+- You can use abilities while being invisible, only moving will make you visible again
+- Impostor, Neutral or Crewmate roles can have this Modifier
+
+### Game Options
+| Name | Description
+|----------|:-------------:|
+| Chameleon Spawn Chance | -
+| Chameleon Quantity | -
+| Time Until Fading Starts | -
+| Fade Duration | - 
+| Minimum Visibility | -
+-----------------------
+
+## Shifter
+
+The Shifter is a Modifier that can shift with another player. If the other player is Crewmate as well, they will swap their roles.\
+Swapping roles with an Impostor or Neutral fails and the Shifter commits suicide after the next meeting (there won't be a body).\
+The Shift will always be performed at the end of the next meeting right before a player is exiled. The target needs to be chosen during the round.\
+Even if the Shifter or the target dies before the meeting, the Shift will still be performed.\
+\
+**NOTE:**
+- The Shifter shift will always be triggered before the Erase (hence either the new role of the Shifter will be erased or the Shifter gets the role of their target, depending on whom the Eraser erased)
+- One time use abilities (e.g. shielding a player or Engineer sabotage fix) can only used by one player in the game (i.e. the Shifter
+can only use them, if the previous player did not use them before)
+- The Shifter button is located in the bottom left corner right next to the garlic button (if the Vampire is enabled)
+- Only a Crewmate role can have this Modifier
+
+### Game Options
+| Name | Description
+|----------|:-------------:|
+| Shifter Spawn Chance | -
+-----------------------
+
 ## Bloody
 
 If killed, the Bloody Modifier will leave a trail for x-seconds on their killer. The trail will have the color of the killed person.\
