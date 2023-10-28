@@ -53,3 +53,118 @@ Example: If you configure 4 common tasks on Airship crewmates will only receive 
 The game will **remain** in the preset for that random map after the match.
 
 The random map presets can still be used like normal presets, if you **turn of** `Play On A Random Map` (make sure you do this in all presets you are using).
+
+***
+
+# Gamemodes
+
+## Guesser Modifier
+The **Guesser-Gamemode** is an extension to the Classic-Gamemode and gives you a multitude of new options for Guessers.\
+The Guesser is now like an addition and can be applied to all players IF you want to. Settings are available to set the number of guessers for each team separately (Impostor, Neutral, Crewmate).\
+When playing this game mode, the Guessers can have another role (e.g. Medic Guesser). The same
+applies of course for Impostor and/or Neutral roles.\
+Players can additionally have a modifier, if enabled (e.g. Medic Guesser Mini).
+
+### Game Options
+| Name | Description
+|----------|:-------------:|
+| Number of Crew Guessers | -
+| Number of Neutral Guessers | -
+| Number of Impostor Guessers | -
+| Force Jackal Guesser | If set to "On", the first neutral role who will be Guesser is the Jackal. 
+| Force Thief Guesser | If set to "On", the first (or second if Force Jackal Guesser) neutral role who will be Guesser is the Thief. 
+| Guessers Can Have A Modifier | -
+| Guesser Number Of Shots | -
+| Guesser Can Shoot Multiple Times Per Meeting | -
+| Guesses Ignore The Medic Shield | -
+| Evil Guesser Can Guess The Spy | -
+| Guesser Can't Guess Snitch When Tasks Completed | -
+-----------------------
+
+**NOTE**
+- If a Crewmate Guesser gets sidekicked, they will remain a Guesser even if the host (maybe) has set up only 1 "Neutral role Guesser".
+
+## Hide 'n Seek
+The **Hide 'n Seek-Gamemode** is a standalone Gamemode where Hunter have to catch their prey ("Hunted" players).\
+The Hunter and Hunted player who are still alive are displayed to everyone in the bottom left corner (similar to the Arsonist display).\
+When the game starts, the Hunter's movement is disabled for x-seconds (depends on the settings).\
+There is a time-limit for each round, if the timer runs out and at least one Hunted is still alive, the Crew wins. The Hunted players can also win, if Taskwin is enabled and the Crew completes all tasks.\
+If the Hunters kill all players before one of these conditions is triggered, the Hunters win.\
+
+#### Hunter Abilities:
+- Enable arrows (arrows point to all Hunted players for x-seconds (depending on settings))
+- Mobile Admin table (like Hacker)
+- Lighter ability (gives the Hunter a biggier vision radius for x-seconds (depending on settings))
+
+#### Hunted Ability:
+- Timeshield (like Timemaster, depending on settings)
+
+Each Hunter action or finished Crew task will lower the timer by a configurable amount of time.\
+\
+**NOTE:**
+- We added a vent on Polus (Specimen), but only for this Gamemode. The vent is connected with Admin & Lab.
+- The Report button lights up, but cannot be pressed.
+- The tasks can be configured separately for this mode, without affecting your normal game settings.
+- Only the Hunter will be rewinded if they try to kill a player with an active timeshield.
+
+### Game Options
+| General | Description | Hunter | Description | Hunted | Description |
+|----------|:-------------:|----------|:-------------:|----------|:-------------:|
+| Map | -                                | Hunter Light Cooldown | -                  | Hunted Shield Cooldown | -
+| Number Of Hunters | -                  | Hunter Light Duration | -                  | Hunted Shield Duration | -
+| Kill Cooldown | -                      | Hunter Light Vision | -                    | Hunted Rewind Time | -
+| Hunter Vision | -                      | Hunter Light Punish in Sec | -             | Hunted Shield Number | -
+| Hunted Vision | -                      | Hunter Admin Cooldown | -
+|  | -                       | Hunter Admin Duration | -
+|  | -                        | Hunter Admin Punish In Sec | -
+|  | -                         | Hunter Arrow Cooldown | -
+|  | -                       | Hunter Arrow Duration | -
+| Task Win Is Possible | -               | Hunter Arrow Punish In Sec | -
+| Finish Tasks Punish In Sec | -
+| Enable Sabotages | -
+| Time The Hunter Needs To Wait | -
+
+## PropHunt
+The **Prop-Gamemode** is a standalone Gamemode where Hunters have to find the disguised players ("Props").\
+The Hunters and Props who are still alive are displayed to everyone in the bottom left corner (similar to the Arsonist display).\
+When the game starts, the Hunter's movement is disabled for x-seconds (depends on the settings), and their screen is blacked out.\
+There is a time-limit for each round, if the timer runs out and at least one Prop is still alive, the remaining Props win.\
+If the Hunters kill all players before the timer runs out the Hunters win.\
+When a Prop dies, they will either join the Hunter team or die (setting).
+
+#### Shared Abilities:
+- Unstuck: By pressing this button, you can travel through walls for a short time. This is needed, because props sometimes get stuck in walls, due to their changed colliders. Don't use it to cheat!
+
+#### Hunter Abilities:
+- Reveal: A random players current prop is revealed to all players for x seconds (according to settings). The timer will be reduced by *punish* s.
+- Mobile Admin table (like Hacker) - Normal Admin table shares the cooldown
+- Find: Display the DangerMeter known from Vanilla HideNSeek for x seconds. The dangerlevel is rising the closer the Hunter gets to the neares prop.  
+#### Prop Abilities:
+- Invisibility: As a disguised Prop, become invisible for x seconds.
+- Speedboost: Move faster for x seconds.
+- Disguise: While near a usable object, press the button to disguise as the displayed object!
+
+**NOTE:**
+- The Report button lights up, but cannot be pressed.
+- Hunters can vent
+- The Kill Button and Vent Button are permanently enabled, so that you cannot use them to check if there is a prop nearby
+- The Kill Button can always be pressed, but you can also miss if no Prop is nearby. The cooldown can be configured for hits and misses seperately.
+- Usable prop objects are: All task consoles as well as many objects (rocks, snowpeople, barriers, beds, tables, ...)
+- Any object on **LevelImposter** maps, that contains `liprop` in its name and has a `SpriteRenderer` (+ Sprite) will be usable as a prop too!
+
+
+### Game Options
+| General | Description | Hunter | Description | Hunted | Description |
+|----------|:-------------:|----------|:-------------:|----------|:-------------:|
+| Map | -                     | Number of Hunters | -                  | Props Become Hunters When Found | -
+| Timer in Min | -            | Initial Blackout Duration | -          | Invisibility Enabled | -
+| Unstuck Cooldown | -        | Kill Cooldown After Miss | -           | Invisibility Cooldown | -
+| Unstuck Duration | -        | Kill Cooldown After Hit | -            | Invisibility Duration | -
+| Hunter Vision | -           | Reveal Prop Cooldown | -               | Speedboost Enabled | -
+| Prop Vision | -             | Reveal Prop Duration | -               | Speedboost Cooldown | -
+|  | -             | Reveal Time Punish | deducted from rem. timer | Speedboost Duration | - 
+|  | -                         |  Hunter Admin Cooldown | - | Speedboost Ratio | Factor with which speed is multiplied 
+|  | -                       | Find Cooldown | -
+|  | -               | Find Duration | -
+
+***
