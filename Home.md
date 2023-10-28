@@ -15,7 +15,7 @@ The **The Other Roles** is a mod for [Among Us](https://store.steampowered.com/a
 Note: Lighter and Darker colors are no longer based on the players color. Instead they are assigned alternatingly, s.t. they are always balanced in a lobby.
 
 A big thank you goes to Avlona & Listoric for sorting the colors in the best possible order (which is surprisingly hard to do)!
-![TOR Colors](./Images/TOR_colors.jpg)
+![TOR Colors](https://github.com/Karrakurt/TheOtherRolesRu/blob/main/Images/TOR_colors.jpg)
 
 ### GCERROR
 If the error message "Fatal Error in GC - Collecting from unknown thread" stops you from playing the game, you can now disable the mod-updater, which causes this error.
